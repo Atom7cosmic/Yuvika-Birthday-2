@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A special birthday surprise for Yuvika, with all my love. 💕" />
+  <title>Happy Birthday Yuvika 🎂💕</title>
+
+  <!-- Google Fonts: Fredoka One (heading) + Quicksand (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════
+       SHARED AUDIO — starts on Screen 1 button click
+       ═══════════════════════════════════════════════════ -->
+  <audio
+    id="bgAudio"
+    src="assets/audio/baar-baar-din-ye-aye.mp3"
+    loop
+    preload="auto"
+  ></audio>
+
+  <!-- ═══════════════════════════════════════════════════
+       SCREEN 1 — Landing / Apology
+       ═══════════════════════════════════════════════════ -->
+  <section id="screen1" class="screen active">
+
+    <!-- Floating hearts particle layer -->
+    <div id="heartsLayer1" class="hearts-layer" aria-hidden="true"></div>
+
+    <!-- Corner roses -->
+    <div class="rose rose-tl" aria-hidden="true">🌹</div>
+    <div class="rose rose-tr" aria-hidden="true">🌹</div>
+    <div class="rose rose-bl" aria-hidden="true">🌹</div>
+    <div class="rose rose-br" aria-hidden="true">🌹</div>
+    <div class="rose rose-ml" aria-hidden="true">🌹</div>
+    <div class="rose rose-mr" aria-hidden="true">🌹</div>
+
+    <!-- Centre dialogue box -->
+    <div class="dialogue-wrap">
+      <div class="dialogue-box" role="main">
+        <p class="dialogue-line line1">Happy birthday Bachu 🎂</p>
+        <p class="dialogue-line line2">I'm sorry Cutuz 🥺</p>
+        <button id="enterBtn" class="glow-btn" aria-label="Enter Yuvika's birthday surprise">
+          Click me, Bachu 💗
+        </button>
+      </div>
+      <!-- Chat bubble tail -->
+      <div class="bubble-tail" aria-hidden="true"></div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       SCREEN 2 — The Surprise
+       ═══════════════════════════════════════════════════ -->
+  <section id="screen2" class="screen" aria-hidden="true">
+
+    <!-- Floating hearts + sparkles particle layer -->
+    <div id="heartsLayer2" class="hearts-layer" aria-hidden="true"></div>
+    <div id="sparkleLayer" class="sparkle-layer" aria-hidden="true"></div>
+
+    <!-- Soft radial glow behind everything -->
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <!-- Typewriter message (behind photo) -->
+    <div class="typewriter-wrap" aria-live="polite">
+      <p id="typewriterText" class="typewriter-text"></p>
+      <span class="tw-cursor" aria-hidden="true">|</span>
+    </div>
+
+    <!-- DVD bounce arena -->
+    <div id="dvdArena" class="dvd-arena" aria-label="Bouncing photo of Yuvika">
+      <img
+        id="dvdPhoto"
+        class="dvd-photo"
+        src="assets/photos/photo1.jpg"
+        alt="Yuvika 💕"
+        draggable="false"
+      />
+    </div>
+
+    <!-- Audio control (mute/pause toggle) -->
+    <button
+      id="audioToggle"
+      class="audio-toggle"
+      aria-label="Pause music"
+      title="Pause / resume music"
+    >
+      🎵
+    </button>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
